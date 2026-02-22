@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My First Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">Digital Agency</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <button class="btn btn-warning ms-3" onclick="toggleDarkMode()">Dark Mode</button>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+<section class="hero text-center text-white d-flex align-items-center">
+    <div class="container">
+        <h1 class="display-4 fw-bold">Build Your Digital Presence</h1>
+        <p class="lead">We create modern, responsive and powerful websites.</p>
+        <a href="#services" class="btn btn-warning btn-lg mt-3">Our Services</a>
+    </div>
+</section>
+
+<!-- Services Section -->
+<section id="services" class="container my-5 text-center">
+    <h2 class="mb-4">Our Services</h2>
+    <div class="row">
+
+        <div class="col-md-4">
+            <div class="card p-4">
+                <h4>Web Design</h4>
+                <p>Modern and clean website designs for businesses.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card p-4">
+                <h4>Development</h4>
+                <p>Responsive and fast websites using latest technologies.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card p-4">
+                <h4>SEO Optimization</h4>
+                <p>Improve your online visibility and search rankings.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Testimonials -->
+<section class="bg-light py-5">
+    <div class="container text-center">
+        <h2 class="mb-4">What Clients Say</h2>
+
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card p-3">
+                    <p>"Amazing service and great support!"</p>
+                    <strong>- Rahul</strong>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card p-3">
+                    <p>"Professional and on-time delivery."</p>
+                    <strong>- Priya</strong>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card p-3">
+                    <p>"Highly recommended for modern websites."</p>
+                    <strong>- Aman</strong>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Counter Section -->
+<section class="py-5 text-center bg-dark text-white">
+    <div class="container">
+        <div class="row">
+
+            <div class="col-md-4">
+                <h1 id="count1">0</h1>
+                <p>Projects Completed</p>
+            </div>
+
+            <div class="col-md-4">
+                <h1 id="count2">0</h1>
+                <p>Happy Clients</p>
+            </div>
+
+            <div class="col-md-4">
+                <h1 id="count3">0</h1>
+                <p>Awards Won</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Pricing Section -->
+<section class="container py-5 text-center">
+    <h2 class="mb-5">Our Pricing</h2>
+
+    <div class="row">
+
+        <div class="col-md-4">
+            <div class="card p-4">
+                <h4>Basic</h4>
+                <h2>$99</h2>
+                <p>Simple website</p>
+                <button class="btn btn-outline-dark">Choose Plan</button>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card p-4 border-warning border-3">
+                <h4>Standard</h4>
+                <h2>$199</h2>
+                <p>Business website</p>
+                <button class="btn btn-warning">Choose Plan</button>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card p-4">
+                <h4>Premium</h4>
+                <h2>$399</h2>
+                <p>Advanced features</p>
+                <button class="btn btn-outline-dark">Choose Plan</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="container my-5 text-center">
+    <h2 class="mb-4">About Me</h2>
+    <p>
+        I am a BCA student passionate about building websites using HTML, CSS,
+        JavaScript and Bootstrap. I love learning new technologies.
+    </p>
+</section>
+
+    <!-- Cards Section -->
+    <div class="container my-5">
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">HTML</h5>
+                        <p class="card-text">Structure of website.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">CSS</h5>
+                        <p class="card-text">Design of website.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">JavaScript</h5>
+                        <p class="card-text">Functionality of website.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+<section class="container my-5">
+    <h2 class="text-center mb-4">Contact Me</h2>
+
+    <form onsubmit="return validateForm()">
+        <div class="mb-3">
+            <input type="text" id="name" class="form-control" placeholder="Your Name">
+        </div>
+
+        <div class="mb-3">
+            <input type="email" id="email" class="form-control" placeholder="Your Email">
+        </div>
+
+        <div class="mb-3">
+            <textarea class="form-control" rows="4" placeholder="Your Message"></textarea>
+        </div>
+
+        <div class="text-center">
+            <button type="submit" class="btn btn-dark">Send Message</button>
+        </div>
+    </form>
+</section>
+
+    <footer class="bg-dark text-white pt-4 pb-2">
+    <div class="container text-center">
+        <h5>Digital Agency</h5>
+        <p>Building modern websites for your business.</p>
+        <p>© 2026 All Rights Reserved</p>
+    </div>
+</footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+
+</body>
+</html>
